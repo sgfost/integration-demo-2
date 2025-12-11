@@ -1,7 +1,7 @@
 {
   "@context": "https://w3id.org/codemeta/3.0",
   "@type": "SoftwareSourceCode",
-  "@id": "https://staging.comses.net/codebases/482c4fee-0c2c-48d2-bdde-e1e574f326e7/releases/1.0.0/",
+  "@id": "https://staging.comses.net/codebases/482c4fee-0c2c-48d2-bdde-e1e574f326e7/releases/1.1.0/",
   "name": "Integration demo 2",
   "programmingLanguage": [
     {
@@ -13,9 +13,9 @@
     "None"
   ],
   "applicationCategory": "Computational Model",
-  "downloadUrl": "https://staging.comses.net/codebases/482c4fee-0c2c-48d2-bdde-e1e574f326e7/releases/1.0.0/download/",
+  "downloadUrl": "https://staging.comses.net/codebases/482c4fee-0c2c-48d2-bdde-e1e574f326e7/releases/1.1.0/download/",
   "operatingSystem": "platform_independent",
-  "releaseNotes": "Add the initial model with documentation",
+  "releaseNotes": "add preprocessing script and input/output data",
   "author": [
     {
       "@id": "https://staging.comses.net/users/4278/",
@@ -47,8 +47,8 @@
     "url": "https://www.comses.net",
     "name": "CoMSES Net"
   },
-  "version": "1.0.0",
-  "identifier": "https://staging.comses.net/codebases/482c4fee-0c2c-48d2-bdde-e1e574f326e7/releases/1.0.0/",
+  "version": "1.1.0",
+  "identifier": "https://staging.comses.net/codebases/482c4fee-0c2c-48d2-bdde-e1e574f326e7/releases/1.1.0/",
   "description": "testing CML -> github",
-  "url": "https://staging.comses.net/codebases/482c4fee-0c2c-48d2-bdde-e1e574f326e7/releases/1.0.0/"
+  "url": "https://staging.comses.net/codebases/482c4fee-0c2c-48d2-bdde-e1e574f326e7/releases/1.1.0/"
 }
