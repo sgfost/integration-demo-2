@@ -1,0 +1,17 @@
+abstract: testing CML -> github
+authors:
+- affiliation: Arizona Humanities
+  email: 46429375+sgfost@users.noreply.github.com
+  family-names: f
+  given-names: sgfost
+cff-version: 1.2.0
+date-released: '2025-12-11'
+identifiers:
+- type: url
+  value: https://staging.comses.net/codebases/482c4fee-0c2c-48d2-bdde-e1e574f326e7/releases/1.0.0/
+license: LGPL-3.0
+message: If you use this software, please cite it using the metadata from this file.
+title: Integration demo 2
+type: software
+url: https://staging.comses.net/codebases/482c4fee-0c2c-48d2-bdde-e1e574f326e7/releases/1.0.0/
+version: 1.0.0
